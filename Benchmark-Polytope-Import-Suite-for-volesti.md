@@ -10,7 +10,7 @@ This project builds a compact import layer to convert these datasets into volest
    - Create reproducible export path from Dingo metabolic-network models to volesti inequality format.  
    - Document "model → polytope → sampling" workflow for reproducible experiments.
 
-3. Validation, tests, benchmark zoo  
+3. Validation, tests, benchmark  
    - Add sanity checks (dimensions, constraint counts, structural validation).  
    - Curate small benchmark collection (Netlib + metabolic examples) with regeneration scripts.  
    - Include end-to-end tests verifying converters produce valid volesti input.
