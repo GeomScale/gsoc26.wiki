@@ -24,3 +24,16 @@ In short, each contributor selected for a GSoC project will get paid to work on 
 ### Proposed Projects 
 
 See: [table of proposed coding projects](https://github.com/GeomScale/gsoc26/wiki/table-of-proposed-coding-projects)
+
+### AI Assistance Policy
+
+GeomScale welcomes the use of AI tools to assist with learning, research, drafting ideas, and refining your understanding of project requirements. However, all final submissions must demonstrate contributor's comprehension and ownership of the technical content.
+
+Requirements for AI use:
+
+1. The contributor must perform manual inspection: They must read, understand, and verify every line of AI-generated code, text, or output before including it in tests, proposals, or code repositories.
+
+2. The contributor must provide full disclosure: In their proposal and test submissions, they must clearly state: (1) which AI tools/agents were used (e.g., "ChatGPT 5.2, thinking model"), (2) how they were used (e.g., "generated initial proposal draft, refined with manual edits"), and (3) what manual changes they made (e.g., "added specific Netlib LP format details based on reading the README").
+
+3. Raw AI output will be rejected: Proposals or tests that appear to be unedited AI-generated content (e.g., generic phrasing, lack of project-specific technical depth) will not advance. Mentors expect evidence of the contributor's engagement, such as custom examples, detailed timelines, or code demonstrating understanding of GeomScale repositories code internals.
+
