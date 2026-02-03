@@ -23,6 +23,7 @@ Contributors, please look for a project that interests you in the table below. B
 [Counting linear extensions with volume computation and applications in AI](https://github.com/GeomScale/gsoc26/wiki/Counting-linear-extensions-with-volume-computation-and-applications-in-AI) | R&D | C++ | Large | 350 |
 [Expose sampling and volume on spectrahedra to R interface of volesti](https://github.com/GeomScale/gsoc26/wiki/Spectrahedra-R-interface) | Dev | R/Rcpp | Medium | 175 |
 [Expose autodiff to R interface of volesti](https://github.com/GeomScale/gsoc26/wiki/Autodiff-R-interface) | Dev | R/Rcpp | Medium | 175 |
+[Geometric Inference of Convex Bodies from Random Sampling](https://github.com/GeomScale/gsoc26/wiki/Inference-rand-sampl) | R&D | C++/Python | Large | 350|
 
 All contributor applications will be discussed by the **GeomScale** mentor community, and proposals will be ranked considering factors such as quality, contributor's ability to successfully finish the project, and impact for the **GeomScale** project.  A finite number of slots will be granted to **GeomScale** by Google, thus, only the best proposals will get chosen. This implies that it is possible that some ideas will not become GSoC projects even if they are supported by a good contributor application. 
 
